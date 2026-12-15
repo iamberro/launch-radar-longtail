@@ -78,4 +78,4 @@ Open `out/dashboard/index.html` — no server needed, no network requests.
 
 ## Submission status
 
-**Not submitted yet.** Proposed repo: [`iamberro/launch-radar-longtail`](https://github.com/iamberro/launch-radar-longtail) (to be created). Submission via Superteam Earn needs the public repo plus a demo video of at most 3 minutes — both are still to do before 15 Dec 2026, 23:59 UTC.
+This repo is public: [`iamberro/launch-radar-longtail`](https://github.com/iamberro/launch-radar-longtail). A demo video (under 3 minutes, showing the live-data dashboard) has been recorded, and the Superteam Earn submission is in progress ahead of the 15 Dec 2026, 23:59 UTC deadline. Copy `.env.example` to `.env` and fill in your own `COINGECKO_API_KEY` to run the Analyst-mode fetch; no key is committed to this repo.
